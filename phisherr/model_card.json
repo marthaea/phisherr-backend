@@ -1,0 +1,38 @@
+{
+  "trained_on": "2026-12-13",
+  "dataset": "data/url_features.csv (Phishing Dataset for Machine Learning, Tan 2018)",
+  "rows": 10000,
+  "algorithm": "HistGradientBoostingClassifier",
+  "scikit_learn": "1.10.0",
+  "features": [
+    "NumDots",
+    "SubdomainLevel",
+    "PathLevel",
+    "UrlLength",
+    "NumDash",
+    "NumDashInHostname",
+    "AtSymbol",
+    "TildeSymbol",
+    "NumUnderscore",
+    "NumPercent",
+    "NumQueryComponents",
+    "NumAmpersand",
+    "NumHash",
+    "NumNumericChars",
+    "IpAddress",
+    "DomainInSubdomains",
+    "HostnameLength",
+    "PathLength",
+    "QueryLength",
+    "DoubleSlashInPath",
+    "NumSensitiveWords"
+  ],
+  "cross_validation_accuracy": 0.91,
+  "held_out_test": {
+    "accuracy": 0.9175,
+    "precision": 0.9065,
+    "recall": 0.931,
+    "f1": 0.9186,
+    "roc_auc": 0.9713
+  }
+}
