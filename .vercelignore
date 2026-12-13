@@ -1,0 +1,6 @@
+data/
+tests/
+train.py
+requirements-dev.txt
+database_schema.sql
+.github/
